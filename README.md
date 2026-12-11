@@ -1,16 +1,13 @@
-## Hi there 👋
+# G1b4-br 👋
 
-<!--
-**g1b4-br/g1b4-br** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Criador brasileiro construindo produtos digitais e conteúdo com IA.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎙️ **AI Pill** — pílulas diárias curtas em inglês sobre IA e tecnologia.
+- 🎮 **Free Game Hunters** — jogos grátis caçados todos os dias (Steam, Epic, GOG e mais).
+- 📥 **[InstaPulse](https://github.com/g1b4-br/instapulse)** + **[instagram-api](https://github.com/g1b4-br/instagram-api)** — downloader de vídeos do Instagram (front em HTML/JS, API em FastAPI + yt-dlp).
+
+## Ferramentas que uso
+
+Python · FastAPI · HTML/CSS/JS · automação com IA
